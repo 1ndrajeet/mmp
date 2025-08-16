@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Gateway of India, Mumbai",
+    "image": "https://picsum.photos/400/300?random=1"
+  },
+  {
+    "id": 2,
+    "name": "Marine Drive, Mumbai",
+    "image": "https://picsum.photos/400/300?random=2"
+  },
+  {
+    "id": 3,
+    "name": "Lonavala Hill Station, Pune",
+    "image": "https://picsum.photos/400/300?random=3"
+  },
+  {
+    "id": 4,
+    "name": "Mahabaleshwar Hill Station, Satara",
+    "image": "https://picsum.photos/400/300?random=4"
+  },
+  {
+    "id": 5,
+    "name": "Shirdi Sai Baba Temple, Shirdi",
+    "image": "https://picsum.photos/400/300?random=5"
+  },
+  {
+    "id": 6,
+    "name": "Ellora Caves, Aurangabad",
+    "image": "https://picsum.photos/400/300?random=6"
+  },
+  {
+    "id": 7,
+    "name": "Ajanta Caves, Aurangabad",
+    "image": "https://picsum.photos/400/300?random=7"
+  },
+  {
+    "id": 8,
+    "name": "Bhandardara, Ahmednagar",
+    "image": "https://picsum.photos/400/300?random=8"
+  },
+  {
+    "id": 9,
+    "name": "Tarkarli Beach, Sindhudurg",
+    "image": "https://picsum.photos/400/300?random=9"
+  },
+  {
+    "id": 10,
+    "name": "Shaniwar Wada, Pune",
+    "image": "https://picsum.photos/400/300?random=10"
+  },
+  {
+    "id": 11,
+    "name": "Lonar Crater Lake, Buldhana",
+    "image": "https://picsum.photos/400/300?random=11"
+  },
+  {
+    "id": 12,
+    "name": "Raigad Fort, Raigad",
+    "image": "https://picsum.photos/400/300?random=12"
+  }
+]
